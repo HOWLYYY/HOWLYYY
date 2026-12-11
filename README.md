@@ -10,6 +10,7 @@ M.Sc. Computer Science, University of Passau.
 
 Repositories from Tabby, Yandex Bank and Sberbank are private. What is public:
 
+- [payout-ledger](https://github.com/HOWLYYY/payout-ledger) — merchant payouts in Spring Boot and PostgreSQL. A refund taken from a later period keeps the original order, and closing the same period again does not post it twice.
 - [customs-parts-analytics](https://github.com/HOWLYYY/customs-parts-analytics) — reconciliation and data-quality checks on a synthetic parts catalog. Python, SQLite, Power BI.
 - [automated-program-repair](https://github.com/HOWLYYY/automated-program-repair) — GenProg-style repair for small Python programs: fault localization, line mutations, pytest as the fitness function.
 
